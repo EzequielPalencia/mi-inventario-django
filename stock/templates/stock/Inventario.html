@@ -1,0 +1,6 @@
+<h1>Mi Inventario</h1>
+<ul>
+    {% for p in productos %}
+        <li>{{ p.nombre }} - Cantidad: {{ p.cantidad }} - Precio: ${{ p.precio }}</li>
+    {% endfor %}
+</ul>
